@@ -97,7 +97,7 @@
       "require": "./dist/useFocus.js",
       "types": "./dist/useFocus.d.ts"
     },
-    "./useHovered": {
+    "./useHover": {
       "import": "./dist/useHover.mjs",
       "require": "./dist/useHover.js",
       "types": "./dist/useHover.d.ts"
@@ -106,6 +106,126 @@
       "import": "./dist/useEventListener.mjs",
       "require": "./dist/useEventListener.js",
       "types": "./dist/useEventListener.d.ts"
+    },
+    "./useCookie": {
+      "import": "./dist/useCookie.mjs",
+      "require": "./dist/useCookie.js",
+      "types": "./dist/useCookie.d.ts"
+    },
+    "./useCopyToClipboard": {
+      "import": "./dist/useCopyToClipboard.mjs",
+      "require": "./dist/useCopyToClipboard.js",
+      "types": "./dist/useCopyToClipboard.d.ts"
+    },
+    "./useDocumentTitle": {
+      "import": "./dist/useDocumentTitle.mjs",
+      "require": "./dist/useDocumentTitle.js",
+      "types": "./dist/useDocumentTitle.d.ts"
+    },
+    "./useElementPosition": {
+      "import": "./dist/useElementPosition.mjs",
+      "require": "./dist/useElementPosition.js",
+      "types": "./dist/useElementPosition.d.ts"
+    },
+    "./useElementReplace": {
+      "import": "./dist/useElementReplace.mjs",
+      "require": "./dist/useElementReplace.js",
+      "types": "./dist/useElementReplace.d.ts"
+    },
+    "./useElementSize": {
+      "import": "./dist/useElementSize.mjs",
+      "require": "./dist/useElementSize.js",
+      "types": "./dist/useElementSize.d.ts"
+    },
+    "./useFetch": {
+      "import": "./dist/useFetch.mjs",
+      "require": "./dist/useFetch.js",
+      "types": "./dist/useFetch.d.ts"
+    },
+    "./useFocusTrap": {
+      "import": "./dist/useFocusTrap.mjs",
+      "require": "./dist/useFocusTrap.js",
+      "types": "./dist/useFocusTrap.d.ts"
+    },
+    "./useGeolocation": {
+      "import": "./dist/useGeolocation.mjs",
+      "require": "./dist/useGeolocation.js",
+      "types": "./dist/useGeolocation.d.ts"
+    },
+    "./useIdle": {
+      "import": "./dist/useIdle.mjs",
+      "require": "./dist/useIdle.js",
+      "types": "./dist/useIdle.d.ts"
+    },
+    "./useImagePreload": {
+      "import": "./dist/useImagePreload.mjs",
+      "require": "./dist/useImagePreload.js",
+      "types": "./dist/useImagePreload.d.ts"
+    },
+    "./useKeySequence": {
+      "import": "./dist/useKeySequence.mjs",
+      "require": "./dist/useKeySequence.js",
+      "types": "./dist/useKeySequence.d.ts"
+    },
+    "./useMount": {
+      "import": "./dist/useMount.mjs",
+      "require": "./dist/useMount.js",
+      "types": "./dist/useMount.d.ts"
+    },
+    "./useOnScreen": {
+      "import": "./dist/useOnScreen.mjs",
+      "require": "./dist/useOnScreen.js",
+      "types": "./dist/useOnScreen.d.ts"
+    },
+    "./useOnScreenAdvanced": {
+      "import": "./dist/useOnScreenAdvanced.mjs",
+      "require": "./dist/useOnScreenAdvanced.js",
+      "types": "./dist/useOnScreenAdvanced.d.ts"
+    },
+    "./usePrefersReducedMotion": {
+      "import": "./dist/usePrefersReducedMotion.mjs",
+      "require": "./dist/usePrefersReducedMotion.js",
+      "types": "./dist/usePrefersReducedMotion.d.ts"
+    },
+    "./useQueue": {
+      "import": "./dist/useQueue.mjs",
+      "require": "./dist/useQueue.js",
+      "types": "./dist/useQueue.d.ts"
+    },
+    "./useReload": {
+      "import": "./dist/useReload.mjs",
+      "require": "./dist/useReload.js",
+      "types": "./dist/useReload.d.ts"
+    },
+    "./useScriptLoader": {
+      "import": "./dist/useScriptLoader.mjs",
+      "require": "./dist/useScriptLoader.js",
+      "types": "./dist/useScriptLoader.d.ts"
+    },
+    "./useShimmer": {
+      "import": "./dist/useShimmer.mjs",
+      "require": "./dist/useShimmer.js",
+      "types": "./dist/useShimmer.d.ts"
+    },
+    "./useTheme": {
+      "import": "./dist/useTheme.mjs",
+      "require": "./dist/useTheme.js",
+      "types": "./dist/useTheme.d.ts"
+    },
+    "./useUnmount": {
+      "import": "./dist/useUnmount.mjs",
+      "require": "./dist/useUnmount.js",
+      "types": "./dist/useUnmount.d.ts"
+    },
+    "./useWhyDidYouUpdate": {
+      "import": "./dist/useWhyDidYouUpdate.mjs",
+      "require": "./dist/useWhyDidYouUpdate.js",
+      "types": "./dist/useWhyDidYouUpdate.d.ts"
+    },
+    "./useWindowFocus": {
+      "import": "./dist/useWindowFocus.mjs",
+      "require": "./dist/useWindowFocus.js",
+      "types": "./dist/useWindowFocus.d.ts"
     }
   },
   "scripts": {
