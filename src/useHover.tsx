@@ -29,3 +29,5 @@ export const useHovered = (ref: React.RefObject<HTMLElement>, defaultValue: bool
 
   return isHovered;
 };
+
+export { useHovered as useHover };

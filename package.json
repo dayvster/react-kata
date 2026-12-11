@@ -229,8 +229,8 @@
     }
   },
   "scripts": {
-    "build": "tsup src/**/*.ts --format cjs,esm --dts --minify --no-sourcemap --clean --target es2018",
-    "dev": "tsup src/**/*.ts --watch --format cjs,esm --dts --target es2018",
+    "build": "tsup \"src/*.{ts,tsx}\" --format cjs,esm --dts --minify --no-sourcemap --clean --target es2018",
+    "dev": "tsup \"src/*.{ts,tsx}\" --watch --format cjs,esm --dts --target es2018",
     "test": "jest --env=jsdom --testMatch '**/tests/**/*.test.tsx'"
   },
   "peerDependencies": {
